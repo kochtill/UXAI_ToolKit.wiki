@@ -1,7 +1,7 @@
 > [Start](https://github.com/kochtill/UXAI_ToolKit/wiki/Willkommen-zum-UXAI-Tool-Kit)
 >> [Kategorien](https://github.com/kochtill/UXAI_ToolKit/wiki/Fragen-Kategorien)
 <details>
-<summary>Kategorien</summary>
+>>><summary>Kategorien</summary>
 
 * >>>[How(Global)](https://github.com/kochtill/UXAI_ToolKit/wiki/How(Global)-Kategroie)
 * >>>[Why](https://github.com/kochtill/UXAI_ToolKit/wiki/Why-Kategorie)
