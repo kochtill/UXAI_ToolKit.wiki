@@ -1,0 +1,1 @@
+Sammlung und Erklärung von Fragen zu How Global
